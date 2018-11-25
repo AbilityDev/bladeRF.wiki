@@ -1,0 +1,143 @@
+Welcome to the bladeRF wiki!
+
+This wiki will serve as a place to create some community-based documentation. Please feel free to create a page and link it here!
+
+= Getting Started =
+
+== bladeRF software build/installation ==
+
+These guides describe the process of building and installing the bladeRF software from source code. If you've just received your bladeRF, this is the place to start.
+
+* [[Getting Started: Linux Live Images]]
+* [[Getting Started: Linux]]
+* [[Getting Started: Windows]]
+* [[Getting Started: Mac OSX]]
+* [[Getting Started: Verifying Basic Device Operation]]
+
+== bladeRF firmware images ==
+* [https://www.nuand.com/fx3_images/ FX3 firmware images]
+* [https://www.nuand.com/fpga_images/ FPGA images]
+
+== Expansion Boards and Accessories ==
+
+* [[Getting Started: XB200 Transverter Board|Getting Started: XB-200 Transverter Board]]
+* [[Getting Started: XB300 Amplifier Board|Getting Started: XB-300 Amplifier Board]]
+* [[bladeRF Accessories]]
+
+== Developing with libbladeRF ==
+
+* [https://www.nuand.com/bladeRF-doc/libbladeRF/ libbladeRF API documentation]
+
+= Help and How-to's =
+* [[Troubleshooting]]
+** This guide lists common problems and issues, with some advice and potential fixes.
+* [[Upgrading-bladeRF-firmware|Upgrading the bladeRF firmware]]
+** This guide describes both the normal firmware and bootloader-based firmware upgrade procedures.
+* [[bladeRF CLI Tips and Tricks]]
+** This pages provides information regarding the use of the bladeRF-cli
+* [[FPGA Autoloading]]
+** Setting up the bladeRF to have its FPGA loaded automatically
+* [[DC offset and IQ Imbalance Correction]]
+** Information about DC offset and IQ balance correction mechanisms
+* [[Debugging dropped samples and identifying achievable sample rates]]
+*[https://github.com/pothosware/SoapyBladeRF/wiki#soapy-sdr-plugin-for-blade-rf Soapy SDR plugin for the bladeRF]
+** See the [https://github.com/pothosware/SoapySDR/wiki SoapySDR project] for additional information. Be sure to check out the [https://github.com/pothosware/SoapySDR/wiki/PythonSupport Python] bindings!
+* [[FX3 Firmware]]
+** Information about FX3 firmware development
+* [[FPGA Development]]
+** Information about Altera Cyclone IV FPGA development
+
+= Projects, Papers, and Blogs =
+Feel free to share your favorite projects, papers, blogs, etc. containing bladeRF and/or SDR content! Be sure to also check out the  [https://www.nuand.com/forums/viewforum.php?f=8 Project Showcase] on the forums.
+* [http://www.null.ro/ Null Team's] [http://yate.ro/ Yate] & [http://www.yatebts.com YateBTS]
+** [[Setting up Yate and YateBTS with the bladeRF]]
+** [http://blog.yate.ro/ Yate Blog: Software Defined Mobile Network]
+*** [http://blog.yate.ro/2015/05/20/ofdm-the-science-behind-lte/ OFDM - the science behind LTE]
+* [http://www.openairinterface.org/ OpenAirInterface]
+* [http://www.softwareradiosystems.com/ Software Radio System] 
+** [https://github.com/srsLTE/srsUE srsUE] -- [http://www.softwareradiosystems.com/new-srslte-srsue-releases-announced/ bladeRF support added in 1.1]
+** [https://github.com/srsLTE/srsLTE srsLTE]
+* [http://openbts.org/ OpenBTS]
+** [[Minimalistic build and run test for OpenBTS 5]]
+** [https://imjuanpablo.wordpress.com/2015/02/14/should-you-need-openbts-on-your-bladerf/ "Should you need OpenBTS on your bladeRF"] on the ''The Sorrows of Interactive Media'' blog
+* [[ATSC Transmitter]]
+* Blog: [http://www.irrational.net/ Clayton's Domain]
+** [http://www.irrational.net/2014/03/22/reverse-engineering-a-ceiling-fan/ Reverse Engineering a Ceiling Fan]
+** [http://www.irrational.net/2014/03/02/digital-atv/ Digital amateur TV on 70cm, 33cm, and 23cm]
+* GitHub: [https://github.com/argilo argilo's] [https://github.com/argilo/sdr-examples sdr-examples]
+* GitHub: [https://github.com/drmpeg drmpeg's] projects
+** [https://github.com/drmpeg/dtv-utils Utilities for SDR digital television]
+** [https://github.com/drmpeg/gr-dvbs A DVB-S transmitter for GNU Radio]
+** [https://github.com/drmpeg/gr-dvbs2 A DVB-S2 and DVB-S2X transmitter for GNU Radio]
+** [https://github.com/drmpeg/gr-atscmap Mapping block for bladeRF ATSC modulater and RRC filter FPGA image]
+* GitHub: [https://github.com/osqzss/gps-sdr-sim#gps-sdr-sim GPS baseband signal generator]
+* GitHub: [https://github.com/taroz/GNSS-SDRLIB#gnss-sdrlib-v20-beta GNSS-SDRLIB: An Open Source GNSS Software Defined Radio Library]
+* DEF CON 23 Slides: [https://media.defcon.org/DEF%20CON%2023/DEF%20CON%2023%20presentations/DEFCON-23-Lin-Huang-Qing-Yang-GPS-Spoofing.pdf GPS Spoofing: Low Cost GPS Simulator] - Huang Lin & Yang Qing
+* Jiao Xianjun (BH1RXH)'s [http://sdr-x.github.io/ tech blog] and [http://www.researchgate.net/profile/Xianjun_Jiao/publications publications]
+** [https://github.com/JiaoXianjun/LTE-Cell-Scanner Fork of an OpenCL accelerated TDD/FDD LTE Scanner, with bladeRF support added]
+** [https://github.com/JiaoXianjun/BTLE A BTLE (Bluetooth Low energy)/BT4.0 radio packet transmitter]
+* GitHub: [https://github.com/pwarren/rtl-entropy rtl-entropy]: An entropy generator using SDR peripherals, including rtl-sdr and BladeRF
+* Blog Post by [https://www.seancassidy.me Sean Cassidy]: [https://www.seancassidy.me/your-own-verifiable-hardware-rng-with-bladerf-sdr.html Your Own Verifiable Hardware RNG with bladeRF SDR]
+* [https://balloonchallenge.org/winner_docs/SpaceTechDemo-MONSTER-team-Report.pdf An inter-balloon data relay using Software Defined Radios: Paving the way for distributed space systems]
+** Congratulations to team MONSTER for winning the "Best Space Technology Demonstration" prize in the [https://balloonchallenge.org/ Global Space Balloon Challenge]!
+* [http://repository.kaust.edu.sa/kaust/handle/10754/559316 Implementation of a Low-Latency Contention-Free Geographical Routing Scheme for Mobile Cyber-Physical Systems]
+* Microsoft Research: 
+** [http://research.microsoft.com/en-US/projects/ziria/ziria-tutorial-summit-updated.pptx Ziria: Wireless Programming for Hardware Dummies]
+** [http://research.microsoft.com/apps/video/dl.aspx?id=244847 Demo of an 802.11a/g sniffer implemented in Ziria]
+* Beep Networks' [http://spectrum-map.beepnetworks.com/?sv=2891&df=400 Spectrum Viewer]
+** Blog Post: [https://medium.com/@BeepLabs/fun-with-software-defined-radios-d547c83a7492 Fun with Software-Defined Radios]
+* [http://www.pothosware.com/ Pothosware]
+** [https://github.com/pothosware/SoapySDR SoapySDR] - Vendor and platform neutral SDR support library
+** [http://www.joshknows.com/blog/70/StatusUpdateBurstyQpskModem QPSK Modem Demo]
+** [http://www.joshknows.com/blog/69/BladeRfSoapySupportWithTimestamps SoapySDR support for bladeRF timestamps]
+* [http://devpost.com/software/ramear RAMEAR] - Receive signals from an air-gapped computer
+** [http://www.thedp.com/article/2016/01/ramear-wins-thirteenth-pennapps PennApps 2016 winner] based upon [https://www.usenix.org/system/files/conference/usenixsecurity15/sec15-paper-guri-update.pdf GSMem paper]
+** [https://github.com/fyquah95/ramear GitHub project page]
+* [http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7378332&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7378332 Software-Defined Radar for Medical Imaging]
+
+
+
+= Tutorials and Related Reading =
+Find or learn something interesting? Share it here!
+
+== Signal Processing and RF ==
+* [http://www.ieee.li/pdf/essay/quadrature_signals.pdf Quadrature Signals: Complex, But Not Complicated]
+* [http://whiteboard.ping.se/SDR/IQ I/Q Data for Dummies]
+* [http://ocw.mit.edu/resources/res-6-007-signals-and-systems-spring-2011/ MIT OpenCourseWare: Signals and Systems (Spring 2011), Prof Alan V. Oppenheim]
+* [http://lea.hamradio.si/~s53mv/navsats/theory.html Complete GPS/GLONASS Receiver Design]
+* [http://people.scs.carleton.ca/~barbeau/SDRCRBook/index.shtml Software Radio for Experimenters with GNU Radio, Octave and Python] by [http://people.scs.carleton.ca/~barbeau/ Michel Barbeau]
+* [http://vanilla.ceat.okstate.edu/assume_synchronized.pdf Let's Assume the System Is Synchronized] by [http://electrical.sdsu.edu/faculty/frederick_harris.html Fredric J. Harris]
+* Presentations:
+** [https://wireless.vt.edu/symposium/2011/tutorials/Session%20A3_Part%203_Multirate_DSP_Wireless_2011.pdf Multirate Digital Signal Processing] by [http://electrical.sdsu.edu/faculty/frederick_harris.html Fredric J. Harris]
+* Videos:
+** [https://www.youtube.com/watch?v=h_7d-m1ehoY Basics of IQ Signals Part I]
+** [https://www.youtube.com/watch?v=5GGD99Qi1PA Basics of IQ Signals Part II]
+* Books:
+** [http://www.amazon.com/Understanding-Digital-Signal-Processing-Edition/dp/0137027419/ Understanding Digital Signal Processing] by Richard G. Lyons
+** [http://www.amazon.com/SOFTWARE-RECEIVER-DESIGN-COMMUNICATIONS-Hardcover/dp/B00IJ7FX44/ Software Receiver Design: Build Your Own Digital Communication System In Five Easy Steps] by C. Richard Johnson, Jr., William A. Sethares, & Andrew G. Klein
+* Application Notes:
+** [http://www.atmel.com/Images/Atmel-9164-Manchester-Coding-Basics_Application-Note.pdf Atmel: Manchester Coding Basics]
+
+== Amateur Radio ==
+* [[American Radio Relay League|http://www.arrl.org]]
+* [[US Amateur Radio Bands|http://labyrinth13.com/Hambands_color.pdf]]
+
+= Development =
+
+See the [https://github.com/Nuand/bladeRF/tree/master/doc doc/] and [https://github.com/Nuand/bladeRF/tree/master/doc/development doc/development] directories for "official" development-related documentation.
+
+== Recommended Reading ==
+* [[git-essentials|Using Git and GitHub]]
+* [[Debugging]]
+
+== Project Maintenance ==
+* [[Linux Distribution Status]]
+* [[Static Analysis]]
+* [[Proposals and Requests]]
+* [[FX3-Firmware|FX3 Firmware Development]]
+
+== Ongoing and future efforts ==
+Working on new functionality or adding bladeRF support to a project? Create a page here to plan and document your efforts.
+
+* Current and planned development [[tasks]]
+* [[OpenBSC]]
